@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+  color: #eff4ec;
+  background: #080d0d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --bg: #080d0d;
+  --surface: #0d1515;
+  --surface-2: #111c1b;
+  --surface-3: #15211f;
+  --line: #22312e;
+  --line-bright: #31433d;
+  --text: #eff4ec;
+  --muted: #88958d;
+  --faint: #53615b;
+  --green: #b8ff37;
+  --green-soft: #8ed53d;
+  --green-dim: #41642b;
+  --orange: #ff9c56;
+  --orange-dim: #6f452d;
+  --blue: #74b8ff;
+  --mono: 'DM Mono', Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--bg); }
+button { font: inherit; }
+button:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+code, .mono { font-family: var(--mono); }
+#root { min-height: 100vh; }
